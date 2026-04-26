@@ -87,9 +87,7 @@ public class TreeIsomorphism {
 
         int[] degree = new int[V];
         for (int v = 0; v < V; v++) {
-            for (int w : graph.adj(v)) {
-                degree[v]++;
-            }
+            degree[v] = graph.degree(v);
         }
 
         if (V == 1) return new int[]{0};
